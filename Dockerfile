@@ -8,7 +8,7 @@ RUN go mod download
 COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -o goals .
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source=https://github.com/icco/goals
 LABEL org.opencontainers.image.description="Daily SMS check-ins for your goals."
