@@ -4,8 +4,8 @@ go 1.27.3
 
 require (
 	github.com/go-chi/chi/v5 v5.5.0
-	github.com/twilio/twilio-go v1.33.1
-	go.icco.me/gutil v1.1.0
+	github.com/twilio/twilio-go v1.34.0
+	go.icco.me/gutil v1.1.2
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
 	go.uber.org/zap v1.28.0
 	gorm.io/driver/postgres v1.6.3
